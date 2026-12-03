@@ -66,6 +66,12 @@ Former DevRel at Xano. Based in Austin, TX.
 
 <br/>
 
+### 2026 GitHub Wrapped
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=WellDunDun&theme=3)](https://git-wrapped.com/profiles/WellDunDun?theme=3)
+
+<br/>
+
 ### Contribution Graph
 
 <div align="center">
