@@ -6,7 +6,7 @@
 <br/>
 
 I build AI products, consult on AI strategy, and contribute to open source.<br/>
-Former DevRel at Xano. Based in Austin, TX.
+[OpenAI Codex Ambassador](https://developers.openai.com/community/codex-ambassadors). Former DevRel at Xano. Based in Austin, TX.
 
 <br/>
 
